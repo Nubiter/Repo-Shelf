@@ -1,28 +1,17 @@
 {
-  "updatedAt": "2026-12-28T04:45:16.043Z",
-  "runCount": 2,
+  "updatedAt": "2026-12-28T15:33:54.643Z",
+  "runCount": 3,
   "mode": "popularity-open-web",
   "curatedCount": 64,
   "categoriesCount": 11,
   "minScore": 6,
   "maxAutoRepos": 80,
-  "newCount": 27,
+  "newCount": 25,
   "newRepos": [
-    {
-      "slug": "erfanzar/inferrax",
-      "name": "inferrax",
-      "stars": "979",
-      "score": 8.8,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic-api",
-      "source": "hacker-news,blog:hn-show"
-    },
     {
       "slug": "Thysrael/Horizon",
       "name": "Horizon",
-      "stars": "21.5k",
+      "stars": "22.3k",
       "score": 9.5,
       "brain": "popularity",
       "category": null,
@@ -33,7 +22,7 @@
     {
       "slug": "italianconcerto/roguelm",
       "name": "roguelm",
-      "stars": "162",
+      "stars": "167",
       "score": 7.9,
       "brain": "popularity",
       "category": null,
@@ -44,7 +33,7 @@
     {
       "slug": "zhengnanli/round-gauge",
       "name": "round-gauge",
-      "stars": "99",
+      "stars": "108",
       "score": 8.3,
       "brain": "popularity",
       "category": null,
@@ -53,20 +42,9 @@
       "source": "hacker-news,blog:hn-show"
     },
     {
-      "slug": "LiteLoaderCC/LiteloaderCC",
-      "name": "LiteloaderCC",
-      "stars": "1.3k",
-      "score": 6.9,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "hacker-news,blog:mastodon-github"
-    },
-    {
       "slug": "RavenscarAI/WholeChip",
       "name": "WholeChip",
-      "stars": "13",
+      "stars": "14",
       "score": 7.7,
       "brain": "popularity",
       "category": null,
@@ -77,7 +55,7 @@
     {
       "slug": "anomalyco/blood",
       "name": "blood",
-      "stars": "17k",
+      "stars": "18.9k",
       "score": 7.3,
       "brain": "popularity",
       "category": null,
@@ -94,6 +72,17 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
+      "source": "hacker-news"
+    },
+    {
+      "slug": "erfanzar/inferrax",
+      "name": "inferrax",
+      "stars": "1k",
+      "score": 7.3,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "anthropic-api",
       "source": "hacker-news"
     },
     {
@@ -130,9 +119,9 @@
       "source": "dev.to"
     },
     {
-      "slug": "opendatalab/MinerU",
-      "name": "MinerU",
-      "stars": "87.4k",
+      "slug": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "stars": "27.2k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -141,9 +130,9 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "HeyPuter/everything",
-      "name": "everything",
-      "stars": "15k",
+      "slug": "opendatalab/MinerU",
+      "name": "MinerU",
+      "stars": "88k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -154,7 +143,7 @@
     {
       "slug": "google/GNM",
       "name": "GNM",
-      "stars": "10.7k",
+      "stars": "10.9k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -165,7 +154,7 @@
     {
       "slug": "openhackai/OpenHack",
       "name": "OpenHack",
-      "stars": "6.3k",
+      "stars": "6.4k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -176,7 +165,7 @@
     {
       "slug": "HKUDS/Vibe-Trading",
       "name": "Vibe-Trading",
-      "stars": "44.4k",
+      "stars": "44.5k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -187,7 +176,7 @@
     {
       "slug": "NVIDIA/garak",
       "name": "garak",
-      "stars": "13.5k",
+      "stars": "13.6k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -198,7 +187,7 @@
     {
       "slug": "Ray-lea/Argus",
       "name": "Argus",
-      "stars": "40.3k",
+      "stars": "41.3k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -207,9 +196,31 @@
       "source": "github-trending:weekly"
     },
     {
+      "slug": "lusor-ai/lusor",
+      "name": "lusor",
+      "stars": "2.3k",
+      "score": 8,
+      "brain": "popularity",
+      "category": "devops",
+      "subcategory": "deploy",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "stars": "3.1k",
+      "score": 8,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
       "slug": "rysana-os/ftlc",
       "name": "ftlc",
-      "stars": "1.7k",
+      "stars": "1.9k",
       "score": 6.5,
       "brain": "popularity",
       "category": null,
@@ -220,7 +231,7 @@
     {
       "slug": "ombrine/ombrine",
       "name": "ombrine",
-      "stars": "140",
+      "stars": "142",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -229,9 +240,9 @@
       "source": "hacker-news"
     },
     {
-      "slug": "google/or-tools",
-      "name": "or-tools",
-      "stars": "16.1k",
+      "slug": "NVIDIA/warp",
+      "name": "warp",
+      "stars": "8.5k",
       "score": 7.5,
       "brain": "popularity",
       "category": null,
@@ -240,10 +251,10 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "NVIDIA/warp",
-      "name": "warp",
-      "stars": "8.2k",
-      "score": 7,
+      "slug": "google/or-tools",
+      "name": "or-tools",
+      "stars": "16.4k",
+      "score": 7.5,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
@@ -251,15 +262,15 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "yushui2022/Moltskin-Browser",
-      "name": "Moltskin-Browser",
-      "stars": "1.3k",
-      "score": 7,
+      "slug": "googleapis/python-genai",
+      "name": "python-genai",
+      "stars": "4.2k",
+      "score": 6.4,
       "brain": "popularity",
-      "category": null,
-      "subcategory": null,
+      "category": "ai",
+      "subcategory": "sdk",
       "proposedCategory": null,
-      "source": "github-trending:daily"
+      "source": "dev.to"
     },
     {
       "slug": "CARSONBOO/2026-schedule-c-csv-categorizer",
@@ -271,42 +282,9 @@
       "subcategory": null,
       "proposedCategory": "1099-taxes",
       "source": "hacker-news"
-    },
-    {
-      "slug": "openai/whisper",
-      "name": "whisper",
-      "stars": "116.4k",
-      "score": 7,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "github-trending:daily"
-    },
-    {
-      "slug": "agegr/pi-web",
-      "name": "pi-web",
-      "stars": "9.6k",
-      "score": 7,
-      "brain": "popularity",
-      "category": "frontend",
-      "subcategory": "ui",
-      "proposedCategory": null,
-      "source": "github-trending:daily"
-    },
-    {
-      "slug": "lone-lang/lone",
-      "name": "lone",
-      "stars": "472",
-      "score": 6.2,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "freestanding",
-      "source": "hacker-news"
     }
   ],
-  "totalAccepted": 59,
+  "totalAccepted": 61,
   "promotedCategories": [],
   "sourceStats": {
     "hacker-news": {
@@ -315,27 +293,27 @@
     },
     "lobsters": {
       "ok": true,
-      "count": 4
+      "count": 2
     },
     "dev.to": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "github-trending:daily": {
       "ok": true,
-      "count": 13
+      "count": 10
     },
     "github-trending:weekly": {
       "ok": true,
-      "count": 15
+      "count": 17
     },
     "blog:hn-show": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "blog:hn-front": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 502"
     },
     "blog:changelog": {
       "ok": true,
@@ -355,11 +333,11 @@
     },
     "blog:mastodon-github": {
       "ok": true,
-      "count": 5
+      "count": 7
     }
   },
   "rejectedSummary": {
-    "low-stars": 11,
+    "low-stars": 12,
     "bad-description-length": 10,
     "fetch-failed": 1,
     "below-score-threshold": 26
@@ -823,6 +801,23 @@
       "subcategory": "ui-skills",
       "proposedCategory": null,
       "discoveredAt": "2026-12-27T18:17:59.184Z"
+    },
+    {
+      "name": "lusor",
+      "slug": "lusor-ai/lusor",
+      "note": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "use": "Popular on GitHub Trending (+922 trending · TypeScript). Check the GitHub README for setup and usage details.",
+      "stars": "2.3k",
+      "starsRaw": 2333,
+      "language": "TypeScript",
+      "url": "https://github.com/lusor-ai/lusor",
+      "score": 8,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "devops",
+      "subcategory": "deploy",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-28T15:33:41.557Z"
     },
     {
       "name": "nitro-ui",
@@ -1335,6 +1330,23 @@
       "discoveredAt": "2026-12-27T18:17:53.073Z"
     },
     {
+      "name": "python-genai",
+      "slug": "googleapis/python-genai",
+      "note": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
+      "use": "Popular on Dev.to (19 pts · 20 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "4.2k",
+      "starsRaw": 4171,
+      "language": "Python",
+      "url": "https://github.com/googleapis/python-genai",
+      "score": 6.4,
+      "brain": "popularity",
+      "source": "dev.to",
+      "category": "ai",
+      "subcategory": "sdk",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-28T15:33:43.595Z"
+    },
+    {
       "name": "paraph",
       "slug": "mr-karan/paraph",
       "note": "Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.",
@@ -1371,29 +1383,12 @@
   ],
   "pendingNewCategories": [
     {
-      "name": "inferrax",
-      "slug": "erfanzar/inferrax",
-      "note": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "use": "Popular on Hacker News & hn show (338 pts · 109 comments · Rust). Check the GitHub README for setup and usage details.",
-      "stars": "979",
-      "starsRaw": 979,
-      "language": "Rust",
-      "url": "https://github.com/erfanzar/inferrax",
-      "score": 8.8,
-      "brain": "popularity",
-      "source": "hacker-news,blog:hn-show",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic-api",
-      "discoveredAt": "2026-12-28T04:44:56.095Z"
-    },
-    {
       "name": "round-gauge",
       "slug": "zhengnanli/round-gauge",
       "note": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
       "use": "Popular on Hacker News & hn show (69 pts · 30 comments · C). Check the GitHub README for setup and usage details.",
-      "stars": "99",
-      "starsRaw": 99,
+      "stars": "108",
+      "starsRaw": 108,
       "language": "C",
       "url": "https://github.com/zhengnanli/round-gauge",
       "score": 8.3,
@@ -1402,15 +1397,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "car-gauge",
-      "discoveredAt": "2026-12-28T04:44:57.106Z"
+      "discoveredAt": "2026-12-28T15:33:36.022Z"
     },
     {
       "name": "WholeChip",
       "slug": "RavenscarAI/WholeChip",
       "note": "Zero-dependency Swift Metal 4.1 FP8 (E4M3) NAX training (2.09x-2.40x MLX), CPU-verified Apple M6 ANE probes, and pipelined ANE||GPU distillation",
       "use": "Popular on Hacker News & hn show (23 pts · 5 comments · Swift). Check the GitHub README for setup and usage details.",
-      "stars": "13",
-      "starsRaw": 13,
+      "stars": "14",
+      "starsRaw": 14,
       "language": "Swift",
       "url": "https://github.com/RavenscarAI/WholeChip",
       "score": 7.7,
@@ -1419,7 +1414,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "apple-silicon",
-      "discoveredAt": "2026-12-28T04:44:58.283Z"
+      "discoveredAt": "2026-12-28T15:33:37.161Z"
     },
     {
       "name": "ladybird",
@@ -1427,7 +1422,7 @@
       "note": "Truly independent web browser",
       "use": "Popular on Hacker News (218 pts · 78 comments · Rust). Check the GitHub README for setup and usage details.",
       "stars": "72.9k",
-      "starsRaw": 72899,
+      "starsRaw": 72912,
       "language": "Rust",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "score": 7.3,
@@ -1436,7 +1431,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "browser",
-      "discoveredAt": "2026-12-28T04:45:01.733Z"
+      "discoveredAt": "2026-12-28T15:33:39.888Z"
     },
     {
       "name": "UTM",
@@ -1444,7 +1439,7 @@
       "note": "Virtual machines for iOS and macOS",
       "use": "Popular on Hacker News (367 pts · 49 comments · Swift). Check the GitHub README for setup and usage details.",
       "stars": "37.7k",
-      "starsRaw": 37657,
+      "starsRaw": 37665,
       "language": "Swift",
       "url": "https://github.com/utmapp/UTM",
       "score": 7.3,
@@ -1453,15 +1448,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "apple",
-      "discoveredAt": "2026-12-28T04:44:59.615Z"
+      "discoveredAt": "2026-12-28T15:33:39.282Z"
     },
     {
       "name": "blood",
       "slug": "anomalyco/blood",
       "note": "A stupidly fast language for building anything.",
-      "use": "Popular on Hacker News (634 pts · 321 comments · C). Check the GitHub README for setup and usage details.",
-      "stars": "17k",
-      "starsRaw": 17042,
+      "use": "Popular on Hacker News (636 pts · 322 comments · C). Check the GitHub README for setup and usage details.",
+      "stars": "18.9k",
+      "starsRaw": 18860,
       "language": "C",
       "url": "https://github.com/anomalyco/blood",
       "score": 7.3,
@@ -1470,13 +1465,30 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "blood",
-      "discoveredAt": "2026-12-28T04:44:58.937Z"
+      "discoveredAt": "2026-12-28T15:33:37.751Z"
+    },
+    {
+      "name": "inferrax",
+      "slug": "erfanzar/inferrax",
+      "note": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "use": "Popular on Hacker News (338 pts · 109 comments · Rust). Check the GitHub README for setup and usage details.",
+      "stars": "1k",
+      "starsRaw": 1023,
+      "language": "Rust",
+      "url": "https://github.com/erfanzar/inferrax",
+      "score": 7.3,
+      "brain": "popularity",
+      "source": "hacker-news",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "anthropic-api",
+      "discoveredAt": "2026-12-28T15:33:38.984Z"
     },
     {
       "name": "2026-schedule-c-csv-categorizer",
       "slug": "CARSONBOO/2026-schedule-c-csv-categorizer",
       "note": "Free starter Python script that sorts a bank or card CSV export into 2026 IRS Schedule C categories (Line 16b/16c, Line 18, Part V) and flags rows for review.",
-      "use": "Popular on Hacker News (79 pts · 17 comments · Python). Check the GitHub README for setup and usage details.",
+      "use": "Popular on Hacker News (81 pts · 17 comments · Python). Check the GitHub README for setup and usage details.",
       "stars": "31",
       "starsRaw": 31,
       "language": "Python",
@@ -1487,24 +1499,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "1099-taxes",
-      "discoveredAt": "2026-12-28T04:45:05.522Z"
-    },
-    {
-      "name": "lone",
-      "slug": "lone-lang/lone",
-      "note": "The standalone Linux Lisp",
-      "use": "Popular on Hacker News (65 pts · 14 comments · C). Check the GitHub README for setup and usage details.",
-      "stars": "472",
-      "starsRaw": 472,
-      "language": "C",
-      "url": "https://github.com/lone-lang/lone",
-      "score": 6.2,
-      "brain": "popularity",
-      "source": "hacker-news",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "freestanding",
-      "discoveredAt": "2026-12-28T04:45:05.821Z"
+      "discoveredAt": "2026-12-28T15:33:44.009Z"
     }
   ]
 }
