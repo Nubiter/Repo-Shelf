@@ -1,39 +1,28 @@
 {
-  "updatedAt": "2026-12-29T01:29:13.246Z",
-  "runCount": 4,
+  "updatedAt": "2026-12-29T14:32:34.878Z",
+  "runCount": 5,
   "mode": "popularity-open-web",
   "curatedCount": 64,
   "categoriesCount": 11,
   "minScore": 6,
   "maxAutoRepos": 80,
-  "newCount": 28,
+  "newCount": 26,
   "newRepos": [
     {
-      "slug": "facebookresearch/stem-fission",
-      "name": "stem-fission",
-      "stars": "74",
-      "score": 8.9,
+      "slug": "kklemon/gpucc",
+      "name": "gpucc",
+      "stars": "319",
+      "score": 9.4,
       "brain": "popularity",
-      "category": "ai",
-      "subcategory": "sdk",
+      "category": null,
+      "subcategory": null,
       "proposedCategory": null,
       "source": "hacker-news,blog:hn-show,blog:mastodon-github"
     },
     {
-      "slug": "LayoutXML/Umber-Finch-check",
-      "name": "Umber-Finch-check",
-      "stars": "124",
-      "score": 8.4,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic",
-      "source": "hacker-news,blog:mastodon-github"
-    },
-    {
-      "slug": "Thysrael/Horizon",
-      "name": "Horizon",
-      "stars": "22.7k",
+      "slug": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "stars": "29.5k",
       "score": 9.5,
       "brain": "popularity",
       "category": null,
@@ -42,9 +31,31 @@
       "source": "github-trending:daily,github-trending:weekly"
     },
     {
+      "slug": "Thysrael/Horizon",
+      "name": "Horizon",
+      "stars": "23.4k",
+      "score": 9.5,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily,github-trending:weekly"
+    },
+    {
+      "slug": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "stars": "277.2k",
+      "score": 9,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily,blog:changelog"
+    },
+    {
       "slug": "italianconcerto/roguelm",
       "name": "roguelm",
-      "stars": "171",
+      "stars": "172",
       "score": 7.9,
       "brain": "popularity",
       "category": null,
@@ -55,7 +66,7 @@
     {
       "slug": "zhengnanli/round-gauge",
       "name": "round-gauge",
-      "stars": "108",
+      "stars": "114",
       "score": 8.3,
       "brain": "popularity",
       "category": null,
@@ -64,31 +75,20 @@
       "source": "hacker-news,blog:hn-show"
     },
     {
-      "slug": "1clawAI/redclaw",
-      "name": "redclaw",
-      "stars": "21",
-      "score": 7.7,
+      "slug": "JacksonDam/32Silicon",
+      "name": "32Silicon",
+      "stars": "245",
+      "score": 7.9,
       "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "agent-security",
-      "source": "blog:fosstodon-opensource,blog:mastodon-github"
-    },
-    {
-      "slug": "Aligned-Institute/owasp-llm-procurement-checklist",
-      "name": "owasp-llm-procurement-checklist",
-      "stars": "24",
-      "score": 7.3,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
+      "category": "testing",
+      "subcategory": "e2e",
       "proposedCategory": null,
       "source": "hacker-news,blog:mastodon-github"
     },
     {
       "slug": "RavenscarAI/WholeChip",
       "name": "WholeChip",
-      "stars": "16",
+      "stars": "17",
       "score": 7.7,
       "brain": "popularity",
       "category": null,
@@ -97,47 +97,25 @@
       "source": "hacker-news,blog:hn-show"
     },
     {
-      "slug": "minimaxir/hacker-news-undocumented",
-      "name": "hacker-news-undocumented",
-      "stars": "4.2k",
+      "slug": "anycua/kalino",
+      "name": "kalino",
+      "stars": "304",
+      "score": 7.1,
+      "brain": "popularity",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "source": "hacker-news,blog:hn-show"
+    },
+    {
+      "slug": "LayoutXML/Umber-Finch-check",
+      "name": "Umber-Finch-check",
+      "stars": "329",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
-      "proposedCategory": null,
-      "source": "hacker-news"
-    },
-    {
-      "slug": "fournarin/claymation",
-      "name": "claymation",
-      "stars": "939",
-      "score": 7.3,
-      "brain": "popularity",
-      "category": "ai-skills",
-      "subcategory": "ui-skills",
-      "proposedCategory": null,
-      "source": "hacker-news"
-    },
-    {
-      "slug": "erfanzar/inferrax",
-      "name": "inferrax",
-      "stars": "1k",
-      "score": 7.3,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic-api",
-      "source": "hacker-news"
-    },
-    {
-      "slug": "utmapp/UTM",
-      "name": "UTM",
-      "stars": "37.7k",
-      "score": 7.3,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "apple",
+      "proposedCategory": "anthropic",
       "source": "hacker-news"
     },
     {
@@ -152,20 +130,9 @@
       "source": "hacker-news"
     },
     {
-      "slug": "sylwia-lask/unplugged-resort-mcp-app",
-      "name": "unplugged-resort-mcp-app",
-      "stars": "6",
-      "score": 6.9,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "dev.to"
-    },
-    {
-      "slug": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "stars": "28.3k",
+      "slug": "thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "stars": "4.9k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -174,9 +141,20 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "opendatalab/MinerU",
-      "name": "MinerU",
-      "stars": "88.4k",
+      "slug": "mattpocock/skills",
+      "name": "skills",
+      "stars": "360.3k",
+      "score": 8,
+      "brain": "popularity",
+      "category": "ai-skills",
+      "subcategory": "ui-skills",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "HeyPuter/everything",
+      "name": "everything",
+      "stars": "16.6k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -185,9 +163,9 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "google/GNM",
-      "name": "GNM",
-      "stars": "11k",
+      "slug": "NVIDIA/NOCA",
+      "name": "NOCA",
+      "stars": "14.3k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -196,9 +174,9 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "openhackai/OpenHack",
-      "name": "OpenHack",
-      "stars": "6.5k",
+      "slug": "google/GNM",
+      "name": "GNM",
+      "stars": "11.3k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -209,7 +187,7 @@
     {
       "slug": "HKUDS/Vibe-Trading",
       "name": "Vibe-Trading",
-      "stars": "44.6k",
+      "stars": "44.8k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -218,9 +196,20 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "NVIDIA/garak",
-      "name": "garak",
-      "stars": "13.6k",
+      "slug": "anthropics/sandbox-runtime",
+      "name": "sandbox-runtime",
+      "stars": "8.7k",
+      "score": 8,
+      "brain": "popularity",
+      "category": "iot",
+      "subcategory": "blocking",
+      "proposedCategory": null,
+      "source": "github-trending:weekly"
+    },
+    {
+      "slug": "google/or-tools",
+      "name": "or-tools",
+      "stars": "16.8k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -229,31 +218,20 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "Ray-lea/Argus",
-      "name": "Argus",
-      "stars": "41.9k",
+      "slug": "opendatalab/MinerU",
+      "name": "MinerU",
+      "stars": "88.9k",
       "score": 8,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
       "source": "github-trending:weekly"
-    },
-    {
-      "slug": "thisnick/agent-wechat",
-      "name": "agent-wechat",
-      "stars": "3.6k",
-      "score": 8,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "github-trending:daily"
     },
     {
       "slug": "rysana-os/ftlc",
       "name": "ftlc",
-      "stars": "1.9k",
+      "stars": "2k",
       "score": 6.5,
       "brain": "popularity",
       "category": null,
@@ -264,7 +242,7 @@
     {
       "slug": "ombrine/ombrine",
       "name": "ombrine",
-      "stars": "143",
+      "stars": "145",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -273,51 +251,51 @@
       "source": "hacker-news"
     },
     {
-      "slug": "NVIDIA/warp",
-      "name": "warp",
-      "stars": "8.7k",
+      "slug": "pbakaus/impeccable",
+      "name": "impeccable",
+      "stars": "132.6k",
       "score": 7.5,
       "brain": "popularity",
-      "category": null,
-      "subcategory": null,
+      "category": "ai-skills",
+      "subcategory": "ui-skills",
       "proposedCategory": null,
       "source": "github-trending:daily"
     },
     {
-      "slug": "google/or-tools",
-      "name": "or-tools",
-      "stars": "16.6k",
-      "score": 7.5,
+      "slug": "infiniflow/ragflow",
+      "name": "ragflow",
+      "stars": "96.5k",
+      "score": 7,
       "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "github-trending:daily"
-    },
-    {
-      "slug": "yushui2022/Moltskin-Browser",
-      "name": "Moltskin-Browser",
-      "stars": "1.7k",
-      "score": 7.5,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
+      "category": "ai",
+      "subcategory": "retrieval",
       "proposedCategory": null,
       "source": "github-trending:daily"
     },
     {
       "slug": "CARSONBOO/2026-schedule-c-csv-categorizer",
       "name": "2026-schedule-c-csv-categorizer",
-      "stars": "31",
+      "stars": "33",
       "score": 6.8,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": "1099-taxes",
       "source": "hacker-news"
+    },
+    {
+      "slug": "shinyobjectz/raea",
+      "name": "raea",
+      "stars": "7.2k",
+      "score": 7,
+      "brain": "popularity",
+      "category": "ai-skills",
+      "subcategory": "blender-skills",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
     }
   ],
-  "totalAccepted": 63,
+  "totalAccepted": 70,
   "promotedCategories": [],
   "sourceStats": {
     "hacker-news": {
@@ -326,11 +304,11 @@
     },
     "lobsters": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "dev.to": {
       "ok": true,
-      "count": 10
+      "count": 7
     },
     "github-trending:daily": {
       "ok": true,
@@ -338,11 +316,11 @@
     },
     "github-trending:weekly": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "blog:hn-show": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "blog:hn-front": {
       "ok": false,
@@ -362,18 +340,20 @@
     },
     "blog:fosstodon-opensource": {
       "ok": true,
-      "count": 8
+      "count": 2
     },
     "blog:mastodon-github": {
       "ok": true,
-      "count": 13
+      "count": 9
     }
   },
   "rejectedSummary": {
-    "low-stars": 12,
-    "bad-description-length": 8,
-    "fetch-failed": 2,
-    "below-score-threshold": 24
+    "low-stars": 14,
+    "bad-description-length": 7,
+    "fetch-failed": 1,
+    "stale": 1,
+    "below-score-threshold": 27,
+    "inactive-or-fork": 1
   },
   "repos": [
     {
@@ -785,6 +765,23 @@
       "discoveredAt": "2026-12-27T18:12:12.816Z"
     },
     {
+      "name": "skills",
+      "slug": "mattpocock/skills",
+      "note": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
+      "use": "Popular on GitHub Trending (+1073 trending · Shell). Check the GitHub README for setup and usage details.",
+      "stars": "360.3k",
+      "starsRaw": 360256,
+      "language": "Shell",
+      "url": "https://github.com/mattpocock/skills",
+      "score": 8,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "ai-skills",
+      "subcategory": "ui-skills",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:20.786Z"
+    },
+    {
       "name": "git",
       "slug": "git/git",
       "note": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
@@ -834,6 +831,23 @@
       "subcategory": "engines",
       "proposedCategory": null,
       "discoveredAt": "2026-12-27T18:17:59.702Z"
+    },
+    {
+      "name": "sandbox-runtime",
+      "slug": "anthropics/sandbox-runtime",
+      "note": "Star anthropics / sandbox-runtime A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "use": "Popular on GitHub Trending (+1054 trending · TypeScript). Check the GitHub README for setup and usage details.",
+      "stars": "8.7k",
+      "starsRaw": 8707,
+      "language": "TypeScript",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "score": 8,
+      "brain": "popularity",
+      "source": "github-trending:weekly",
+      "category": "iot",
+      "subcategory": "blocking",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:20.787Z"
     },
     {
       "name": "transitions.dev",
@@ -902,6 +916,23 @@
       "proposedCategory": null,
       "discoveredAt": "2026-12-27T17:40:59.104Z",
       "brain": "rules"
+    },
+    {
+      "name": "32Silicon",
+      "slug": "JacksonDam/32Silicon",
+      "note": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Custom OpenGL-to-Metal layer. Breakthrough performance and rapidly improving compatibility.",
+      "use": "Popular on Hacker News & mastodon github (52 pts · 17 comments · C). Check the GitHub README for setup and usage details.",
+      "stars": "245",
+      "starsRaw": 245,
+      "language": "C",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "score": 7.9,
+      "brain": "popularity",
+      "source": "hacker-news,blog:mastodon-github",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:17.266Z"
     },
     {
       "name": "buse",
@@ -987,6 +1018,23 @@
       "subcategory": "ui-skills",
       "proposedCategory": null,
       "discoveredAt": "2026-12-27T18:12:13.328Z"
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus/impeccable",
+      "note": "Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "use": "Popular on GitHub Trending (+528 trending · Rust). Check the GitHub README for setup and usage details.",
+      "stars": "132.6k",
+      "starsRaw": 132597,
+      "language": "Rust",
+      "url": "https://github.com/pbakaus/impeccable",
+      "score": 7.5,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "ai-skills",
+      "subcategory": "ui-skills",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:22.346Z"
     },
     {
       "name": "Agent-Reach",
@@ -1329,6 +1377,40 @@
       "discoveredAt": "2026-12-27T18:17:58.171Z"
     },
     {
+      "name": "kalino",
+      "slug": "anycua/kalino",
+      "note": "The open-source Skydive: talk to your computer and it clicks, types and opens things. A full-duplex voice agent for macOS, Windows and Linux, with ChatGPT, Claude, DeepSeek or a self-hosted Qwen4.",
+      "use": "Popular on Hacker News & hn show (22 pts · 2 comments · Rust). Check the GitHub README for setup and usage details.",
+      "stars": "304",
+      "starsRaw": 304,
+      "language": "Rust",
+      "url": "https://github.com/anycua/kalino",
+      "score": 7.1,
+      "brain": "popularity",
+      "source": "hacker-news,blog:hn-show",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:19.180Z"
+    },
+    {
+      "name": "ragflow",
+      "slug": "infiniflow/ragflow",
+      "note": "Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "use": "Popular on GitHub Trending (+273 trending · Go). Check the GitHub README for setup and usage details.",
+      "stars": "96.5k",
+      "starsRaw": 96454,
+      "language": "Go",
+      "url": "https://github.com/infiniflow/ragflow",
+      "score": 7,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "ai",
+      "subcategory": "retrieval",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:23.000Z"
+    },
+    {
       "name": "pi-web",
       "slug": "agegr/pi-web",
       "note": "Star agegr / pi-web Web UI for the pi coding agent",
@@ -1344,6 +1426,23 @@
       "subcategory": "ui",
       "proposedCategory": null,
       "discoveredAt": "2026-12-28T04:45:05.523Z"
+    },
+    {
+      "name": "raea",
+      "slug": "shinyobjectz/raea",
+      "note": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "use": "Popular on GitHub Trending (+222 trending · TypeScript). Check the GitHub README for setup and usage details.",
+      "stars": "7.2k",
+      "starsRaw": 7221,
+      "language": "TypeScript",
+      "url": "https://github.com/shinyobjectz/raea",
+      "score": 7,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "ai-skills",
+      "subcategory": "blender-skills",
+      "proposedCategory": null,
+      "discoveredAt": "2026-12-29T14:32:23.338Z"
     },
     {
       "name": "dardo",
@@ -1450,29 +1549,12 @@
   ],
   "pendingNewCategories": [
     {
-      "name": "Umber-Finch-check",
-      "slug": "LayoutXML/Umber-Finch-check",
-      "note": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
-      "use": "Popular on Hacker News & mastodon github (662 pts · 218 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "124",
-      "starsRaw": 124,
-      "language": "Python",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 8.4,
-      "brain": "popularity",
-      "source": "hacker-news,blog:mastodon-github",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic",
-      "discoveredAt": "2026-12-29T01:28:50.277Z"
-    },
-    {
       "name": "round-gauge",
       "slug": "zhengnanli/round-gauge",
       "note": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
       "use": "Popular on Hacker News & hn show (69 pts · 30 comments · C). Check the GitHub README for setup and usage details.",
-      "stars": "108",
-      "starsRaw": 108,
+      "stars": "114",
+      "starsRaw": 114,
       "language": "C",
       "url": "https://github.com/zhengnanli/round-gauge",
       "score": 8.3,
@@ -1481,32 +1563,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "car-gauge",
-      "discoveredAt": "2026-12-29T01:28:51.485Z"
-    },
-    {
-      "name": "redclaw",
-      "slug": "1clawAI/redclaw",
-      "note": "RedClaw — AI-driven red-team engine (AGPL-3.0)",
-      "use": "Popular on fosstodon opensource & mastodon github (Rust). Check the GitHub README for setup and usage details.",
-      "stars": "21",
-      "starsRaw": 21,
-      "language": "Rust",
-      "url": "https://github.com/1clawAI/redclaw",
-      "score": 7.7,
-      "brain": "popularity",
-      "source": "blog:fosstodon-opensource,blog:mastodon-github",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "agent-security",
-      "discoveredAt": "2026-12-29T01:28:52.768Z"
+      "discoveredAt": "2026-12-29T14:32:16.609Z"
     },
     {
       "name": "WholeChip",
       "slug": "RavenscarAI/WholeChip",
       "note": "Zero-dependency Swift Metal 4.1 FP8 (E4M3) NAX training (2.09x-2.40x MLX), CPU-verified Apple M6 ANE probes, and pipelined ANE||GPU distillation",
       "use": "Popular on Hacker News & hn show (23 pts · 5 comments · Swift). Check the GitHub README for setup and usage details.",
-      "stars": "16",
-      "starsRaw": 16,
+      "stars": "17",
+      "starsRaw": 17,
       "language": "Swift",
       "url": "https://github.com/RavenscarAI/WholeChip",
       "score": 7.7,
@@ -1515,7 +1580,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "apple-silicon",
-      "discoveredAt": "2026-12-29T01:28:53.475Z"
+      "discoveredAt": "2026-12-29T14:32:18.414Z"
     },
     {
       "name": "ladybird",
@@ -1523,7 +1588,7 @@
       "note": "Truly independent web browser",
       "use": "Popular on Hacker News (219 pts · 78 comments · Rust). Check the GitHub README for setup and usage details.",
       "stars": "72.9k",
-      "starsRaw": 72917,
+      "starsRaw": 72949,
       "language": "Rust",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "score": 7.3,
@@ -1532,49 +1597,32 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "browser",
-      "discoveredAt": "2026-12-29T01:28:56.307Z"
+      "discoveredAt": "2026-12-29T14:32:20.060Z"
     },
     {
-      "name": "UTM",
-      "slug": "utmapp/UTM",
-      "note": "Virtual machines for iOS and macOS",
-      "use": "Popular on Hacker News (367 pts · 49 comments · Swift). Check the GitHub README for setup and usage details.",
-      "stars": "37.7k",
-      "starsRaw": 37674,
-      "language": "Swift",
-      "url": "https://github.com/utmapp/UTM",
-      "score": 7.3,
+      "name": "Umber-Finch-check",
+      "slug": "LayoutXML/Umber-Finch-check",
+      "note": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "use": "Popular on Hacker News (1051 pts · 348 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "329",
+      "starsRaw": 329,
+      "language": "Python",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 6.9,
       "brain": "popularity",
       "source": "hacker-news",
       "category": null,
       "subcategory": null,
-      "proposedCategory": "apple",
-      "discoveredAt": "2026-12-29T01:28:55.930Z"
-    },
-    {
-      "name": "inferrax",
-      "slug": "erfanzar/inferrax",
-      "note": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "use": "Popular on Hacker News (338 pts · 109 comments · Rust). Check the GitHub README for setup and usage details.",
-      "stars": "1k",
-      "starsRaw": 1047,
-      "language": "Rust",
-      "url": "https://github.com/erfanzar/inferrax",
-      "score": 7.3,
-      "brain": "popularity",
-      "source": "hacker-news",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "anthropic-api",
-      "discoveredAt": "2026-12-29T01:28:55.562Z"
+      "proposedCategory": "anthropic",
+      "discoveredAt": "2026-12-29T14:32:19.488Z"
     },
     {
       "name": "2026-schedule-c-csv-categorizer",
       "slug": "CARSONBOO/2026-schedule-c-csv-categorizer",
       "note": "Free starter Python script that sorts a bank or card CSV export into 2026 IRS Schedule C categories (Line 16b/16c, Line 18, Part V) and flags rows for review.",
-      "use": "Popular on Hacker News (82 pts · 17 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "31",
-      "starsRaw": 31,
+      "use": "Popular on Hacker News (83 pts · 18 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "33",
+      "starsRaw": 33,
       "language": "Python",
       "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
       "score": 6.8,
@@ -1583,7 +1631,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "1099-taxes",
-      "discoveredAt": "2026-12-29T01:29:00.945Z"
+      "discoveredAt": "2026-12-29T14:32:23.338Z"
     }
   ]
 }
