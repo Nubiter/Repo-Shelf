@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2027-01-01T05:20:10.814Z",
-  "runCount": 13,
+  "updatedAt": "2027-01-01T14:29:30.847Z",
+  "runCount": 14,
   "mode": "popularity-open-web",
   "curatedCount": 64,
   "categoriesCount": 11,
   "minScore": 6,
   "maxAutoRepos": 80,
-  "newCount": 18,
+  "newCount": 27,
   "newRepos": [
     {
-      "slug": "opendatalab/MinerU",
-      "name": "MinerU",
-      "stars": "90.7k",
-      "score": 9.5,
+      "slug": "ianchitdas/Cadence",
+      "name": "Cadence",
+      "stars": "20",
+      "score": 8.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
-      "source": "github-trending:daily,github-trending:weekly"
+      "source": "hacker-news,blog:hn-show,blog:fosstodon-opensource,blog:mastodon-github"
     },
     {
-      "slug": "kklemon/gpucc",
-      "name": "gpucc",
-      "stars": "1.2k",
-      "score": 8.4,
+      "slug": "RoanBrand/espix",
+      "name": "espix",
+      "stars": "267",
+      "score": 7.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
-      "source": "hacker-news,blog:hn-show"
+      "source": "hacker-news,blog:hn-front"
     },
     {
-      "slug": "exoharness/firecracker-macos",
-      "name": "firecracker-macos",
-      "stars": "74",
+      "slug": "VNyMay/Manicule",
+      "name": "Manicule",
+      "stars": "6",
       "score": 7.3,
       "brain": "popularity",
-      "category": "mobile",
-      "subcategory": "native",
+      "category": null,
+      "subcategory": null,
       "proposedCategory": null,
-      "source": "hacker-news,blog:mastodon-github"
+      "source": "blog:hn-show,blog:fosstodon-opensource"
     },
     {
       "slug": "LayoutXML/Umber-Finch-check",
       "name": "Umber-Finch-check",
-      "stars": "562",
+      "stars": "568",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -55,7 +55,7 @@
     {
       "slug": "simeronAI/marlin",
       "name": "marlin",
-      "stars": "454",
+      "stars": "461",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -66,7 +66,18 @@
     {
       "slug": "Thysrael/Horizon",
       "name": "Horizon",
-      "stars": "25k",
+      "stars": "25.2k",
+      "score": 8,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:weekly"
+    },
+    {
+      "slug": "opendatalab/MinerU",
+      "name": "MinerU",
+      "stars": "90.9k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -77,7 +88,7 @@
     {
       "slug": "BitterSecurity/Decepticon",
       "name": "Decepticon",
-      "stars": "33.3k",
+      "stars": "33.7k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -86,9 +97,9 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "google/or-tools",
-      "name": "or-tools",
-      "stars": "17.1k",
+      "slug": "NVIDIA/warp",
+      "name": "warp",
+      "stars": "9k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -97,15 +108,59 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "ccch1mneyyy/dsh-Go",
-      "name": "dsh-Go",
-      "stars": "87.6k",
-      "score": 8,
+      "slug": "kklemon/gpucc",
+      "name": "gpucc",
+      "stars": "1.2k",
+      "score": 6.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
-      "source": "github-trending:weekly"
+      "source": "hacker-news"
+    },
+    {
+      "slug": "soxoj/maigret",
+      "name": "maigret",
+      "stars": "43.4k",
+      "score": 7.5,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "lobsters/lobsters",
+      "name": "lobsters",
+      "stars": "4.9k",
+      "score": 6.4,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "aggregator",
+      "source": "lobsters"
+    },
+    {
+      "slug": "jjba23/anansi",
+      "name": "anansi",
+      "stars": "46",
+      "score": 6.8,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "browser",
+      "source": "hacker-news"
+    },
+    {
+      "slug": "DavidHDev/react-bits",
+      "name": "react-bits",
+      "stars": "56.3k",
+      "score": 7.5,
+      "brain": "popularity",
+      "category": "frontend",
+      "subcategory": "ui",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
     },
     {
       "slug": "Co-dfns/Co-dfns",
@@ -119,15 +174,37 @@
       "source": "lobsters"
     },
     {
-      "slug": "jjba23/anansi",
-      "name": "anansi",
-      "stars": "45",
-      "score": 6.8,
+      "slug": "OpenBMB/MiniCPM-o",
+      "name": "MiniCPM-o",
+      "stars": "28.2k",
+      "score": 7.5,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
-      "proposedCategory": "browser",
-      "source": "hacker-news"
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "unslothai/unsloth",
+      "name": "unsloth",
+      "stars": "86.4k",
+      "score": 7.5,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "hatchet-dev/hatchet",
+      "name": "hatchet",
+      "stars": "9k",
+      "score": 7.5,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily"
     },
     {
       "slug": "xorvoid/sectorc",
@@ -143,13 +220,24 @@
     {
       "slug": "zhengnanli/round-gauge",
       "name": "round-gauge",
-      "stars": "139",
+      "stars": "140",
       "score": 6.8,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": "car-gauge",
       "source": "hacker-news"
+    },
+    {
+      "slug": "huggingface/speech-to-speech",
+      "name": "speech-to-speech",
+      "stars": "14.5k",
+      "score": 7,
+      "brain": "popularity",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
     },
     {
       "slug": "CARSONBOO/2026-schedule-c-csv-categorizer",
@@ -165,7 +253,7 @@
     {
       "slug": "everettjf/PocketNT",
       "name": "PocketNT",
-      "stars": "4.5k",
+      "stars": "4.9k",
       "score": 6.8,
       "brain": "popularity",
       "category": null,
@@ -174,10 +262,10 @@
       "source": "hacker-news"
     },
     {
-      "slug": "OpenBMB/MiniCPM-o",
-      "name": "MiniCPM-o",
-      "stars": "28.1k",
-      "score": 7,
+      "slug": "LadybirdBrowser/ladybird",
+      "name": "ladybird",
+      "stars": "73.4k",
+      "score": 6.4,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
@@ -185,9 +273,20 @@
       "source": "github-trending:daily"
     },
     {
-      "slug": "soxoj/maigret",
-      "name": "maigret",
-      "stars": "43.1k",
+      "slug": "t8y2/motty",
+      "name": "motty",
+      "stars": "6.6k",
+      "score": 6.4,
+      "brain": "popularity",
+      "category": "mobile",
+      "subcategory": "native",
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "google/osv-scanner",
+      "name": "osv-scanner",
+      "stars": "12.4k",
       "score": 6.4,
       "brain": "popularity",
       "category": null,
@@ -212,19 +311,19 @@
   "sourceStats": {
     "hacker-news": {
       "ok": true,
-      "count": 46
+      "count": 45
     },
     "lobsters": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "dev.to": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "github-trending:daily": {
       "ok": true,
-      "count": 11
+      "count": 15
     },
     "github-trending:weekly": {
       "ok": true,
@@ -232,11 +331,11 @@
     },
     "blog:hn-show": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "blog:hn-front": {
-      "ok": false,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 2
     },
     "blog:changelog": {
       "ok": true,
@@ -256,15 +355,15 @@
     },
     "blog:mastodon-github": {
       "ok": true,
-      "count": 12
+      "count": 7
     }
   },
   "rejectedSummary": {
-    "low-stars": 14,
-    "bad-description-length": 8,
+    "bad-description-length": 9,
+    "low-stars": 15,
     "fetch-failed": 1,
     "stale": 1,
-    "below-score-threshold": 29,
+    "below-score-threshold": 25,
     "inactive-or-fork": 1
   },
   "repos": [
@@ -1204,6 +1303,23 @@
       "discoveredAt": "2026-12-30T13:39:55.141Z"
     },
     {
+      "name": "react-bits",
+      "slug": "DavidHDev/react-bits",
+      "note": "Star DavidHDev / react-bits The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "use": "Popular on GitHub Trending (+374 trending · JavaScript). Check the GitHub README for setup and usage details.",
+      "stars": "56.3k",
+      "starsRaw": 56256,
+      "language": "JavaScript",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "score": 7.5,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "frontend",
+      "subcategory": "ui",
+      "proposedCategory": null,
+      "discoveredAt": "2027-01-01T14:29:18.345Z"
+    },
+    {
       "name": "ARTEX",
       "slug": "BaaRai/ARTEX",
       "note": "Star BaaRai / ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -1527,6 +1643,23 @@
       "discoveredAt": "2026-12-29T14:32:23.000Z"
     },
     {
+      "name": "speech-to-speech",
+      "slug": "huggingface/speech-to-speech",
+      "note": "Star huggingface / speech-to-speech Build voice agents with open-source models",
+      "use": "Popular on GitHub Trending (+258 trending · Python). Check the GitHub README for setup and usage details.",
+      "stars": "14.5k",
+      "starsRaw": 14507,
+      "language": "Python",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "score": 7,
+      "brain": "popularity",
+      "source": "github-trending:daily",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "discoveredAt": "2027-01-01T14:29:19.558Z"
+    },
+    {
       "name": "pi-web",
       "slug": "agegr/pi-web",
       "note": "Star agegr / pi-web Web UI for the pi coding agent",
@@ -1593,40 +1726,6 @@
       "subcategory": "blender-skills",
       "proposedCategory": null,
       "discoveredAt": "2026-12-27T18:18:02.982Z"
-    },
-    {
-      "name": "C-Portify",
-      "slug": "1c3d1v3r/C-Portify",
-      "note": "USB-B to USB-C conversion kit",
-      "use": "Popular on Hacker News (283 pts · 99 comments). Check the GitHub README for setup and usage details.",
-      "stars": "439",
-      "starsRaw": 439,
-      "language": null,
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "score": 6.5,
-      "brain": "popularity",
-      "source": "hacker-news",
-      "category": "testing",
-      "subcategory": "e2e",
-      "proposedCategory": null,
-      "discoveredAt": "2026-12-27T18:17:53.073Z"
-    },
-    {
-      "name": "shannon",
-      "slug": "KeygraphHQ/shannon",
-      "note": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "use": "Popular on GitHub Trending (+178 trending · TypeScript). Check the GitHub README for setup and usage details.",
-      "stars": "55.8k",
-      "starsRaw": 55795,
-      "language": "TypeScript",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "score": 6.4,
-      "brain": "popularity",
-      "source": "github-trending:daily",
-      "category": "backend",
-      "subcategory": "apis",
-      "proposedCategory": null,
-      "discoveredAt": "2026-12-31T13:53:38.113Z"
     }
   ],
   "pendingNewCategories": [
@@ -1634,9 +1733,9 @@
       "name": "Umber-Finch-check",
       "slug": "LayoutXML/Umber-Finch-check",
       "note": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
-      "use": "Popular on Hacker News (1156 pts · 396 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "562",
-      "starsRaw": 562,
+      "use": "Popular on Hacker News (1159 pts · 396 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "568",
+      "starsRaw": 568,
       "language": "Python",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "score": 6.9,
@@ -1645,15 +1744,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "anthropic",
-      "discoveredAt": "2027-01-01T05:19:53.640Z"
+      "discoveredAt": "2027-01-01T14:29:15.026Z"
     },
     {
       "name": "marlin",
       "slug": "simeronAI/marlin",
       "note": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
-      "use": "Popular on Hacker News (601 pts · 166 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "454",
-      "starsRaw": 454,
+      "use": "Popular on Hacker News (602 pts · 168 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "461",
+      "starsRaw": 461,
       "language": "Python",
       "url": "https://github.com/simeronAI/marlin",
       "score": 6.9,
@@ -1662,15 +1761,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "kv-cache",
-      "discoveredAt": "2027-01-01T05:19:53.994Z"
+      "discoveredAt": "2027-01-01T14:29:15.326Z"
     },
     {
       "name": "PocketNT",
       "slug": "everettjf/PocketNT",
       "note": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "use": "Popular on Hacker News (72 pts · 21 comments · C++). Check the GitHub README for setup and usage details.",
-      "stars": "4.5k",
-      "starsRaw": 4524,
+      "stars": "4.9k",
+      "starsRaw": 4912,
       "language": "C++",
       "url": "https://github.com/everettjf/PocketNT",
       "score": 6.8,
@@ -1679,15 +1778,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "android",
-      "discoveredAt": "2027-01-01T05:19:57.732Z"
+      "discoveredAt": "2027-01-01T14:29:20.122Z"
     },
     {
       "name": "round-gauge",
       "slug": "zhengnanli/round-gauge",
       "note": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
       "use": "Popular on Hacker News (69 pts · 30 comments · C). Check the GitHub README for setup and usage details.",
-      "stars": "139",
-      "starsRaw": 139,
+      "stars": "140",
+      "starsRaw": 140,
       "language": "C",
       "url": "https://github.com/zhengnanli/round-gauge",
       "score": 6.8,
@@ -1696,16 +1795,16 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "car-gauge",
-      "discoveredAt": "2027-01-01T05:19:57.165Z"
+      "discoveredAt": "2027-01-01T14:29:19.288Z"
     },
     {
       "name": "anansi",
       "slug": "jjba23/anansi",
       "note": "The infinitely extensible web browser 🌐 keyboard-driven, mouse-friendly, hackable | Lisp, GNU Guile Scheme, Emacs-like, buffers, modes, history tree and more",
-      "use": "Popular on Hacker News (119 pts · 14 comments · Rust). Check the GitHub README for setup and usage details.",
-      "stars": "45",
-      "starsRaw": 45,
-      "language": "Rust",
+      "use": "Popular on Hacker News (119 pts · 14 comments · Scheme). Check the GitHub README for setup and usage details.",
+      "stars": "46",
+      "starsRaw": 46,
+      "language": "Scheme",
       "url": "https://github.com/jjba23/anansi",
       "score": 6.8,
       "brain": "popularity",
@@ -1713,7 +1812,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "browser",
-      "discoveredAt": "2027-01-01T05:19:56.507Z"
+      "discoveredAt": "2027-01-01T14:29:18.345Z"
     },
     {
       "name": "2026-schedule-c-csv-categorizer",
@@ -1730,7 +1829,24 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "1099-taxes",
-      "discoveredAt": "2027-01-01T05:19:57.463Z"
+      "discoveredAt": "2027-01-01T14:29:19.812Z"
+    },
+    {
+      "name": "lobsters",
+      "slug": "lobsters/lobsters",
+      "note": "Computing-focused community centered around link aggregation and discussion",
+      "use": "Popular on Lobsters (13 pts · 18 comments · Ruby). Check the GitHub README for setup and usage details.",
+      "stars": "4.9k",
+      "starsRaw": 4888,
+      "language": "Ruby",
+      "url": "https://github.com/lobsters/lobsters",
+      "score": 6.4,
+      "brain": "popularity",
+      "source": "lobsters",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "aggregator",
+      "discoveredAt": "2027-01-01T14:29:18.087Z"
     },
     {
       "name": "niri",
@@ -1738,7 +1854,7 @@
       "note": "A scrollable-tiling Wayland compositor.",
       "use": "Popular on Hacker News (56 pts · 5 comments · Rust). Check the GitHub README for setup and usage details.",
       "stars": "29.9k",
-      "starsRaw": 29907,
+      "starsRaw": 29920,
       "language": "Rust",
       "url": "https://github.com/niri-wm/niri",
       "score": 6.2,
@@ -1747,7 +1863,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "rust",
-      "discoveredAt": "2027-01-01T05:19:58.673Z"
+      "discoveredAt": "2027-01-01T14:29:21.061Z"
     }
   ]
 }
