@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:09:24.227Z",
-  "runCount": 12,
+  "updatedAt": "2027-01-01T05:20:10.814Z",
+  "runCount": 13,
   "mode": "popularity-open-web",
   "curatedCount": 64,
   "categoriesCount": 11,
@@ -11,7 +11,7 @@
     {
       "slug": "opendatalab/MinerU",
       "name": "MinerU",
-      "stars": "90.5k",
+      "stars": "90.7k",
       "score": 9.5,
       "brain": "popularity",
       "category": null,
@@ -22,7 +22,7 @@
     {
       "slug": "kklemon/gpucc",
       "name": "gpucc",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "score": 8.4,
       "brain": "popularity",
       "category": null,
@@ -31,9 +31,20 @@
       "source": "hacker-news,blog:hn-show"
     },
     {
+      "slug": "exoharness/firecracker-macos",
+      "name": "firecracker-macos",
+      "stars": "74",
+      "score": 7.3,
+      "brain": "popularity",
+      "category": "mobile",
+      "subcategory": "native",
+      "proposedCategory": null,
+      "source": "hacker-news,blog:mastodon-github"
+    },
+    {
       "slug": "LayoutXML/Umber-Finch-check",
       "name": "Umber-Finch-check",
-      "stars": "561",
+      "stars": "562",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -44,7 +55,7 @@
     {
       "slug": "simeronAI/marlin",
       "name": "marlin",
-      "stars": "450",
+      "stars": "454",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -66,7 +77,7 @@
     {
       "slug": "BitterSecurity/Decepticon",
       "name": "Decepticon",
-      "stars": "33.1k",
+      "stars": "33.3k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -77,7 +88,7 @@
     {
       "slug": "google/or-tools",
       "name": "or-tools",
-      "stars": "17k",
+      "stars": "17.1k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -88,7 +99,7 @@
     {
       "slug": "ccch1mneyyy/dsh-Go",
       "name": "dsh-Go",
-      "stars": "87.3k",
+      "stars": "87.6k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -97,15 +108,15 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "rysana-os/ftlc",
-      "name": "ftlc",
-      "stars": "2.3k",
-      "score": 6.5,
+      "slug": "Co-dfns/Co-dfns",
+      "name": "Co-dfns",
+      "stars": "805",
+      "score": 6.4,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
-      "source": "hacker-news"
+      "source": "lobsters"
     },
     {
       "slug": "jjba23/anansi",
@@ -117,17 +128,6 @@
       "subcategory": null,
       "proposedCategory": "browser",
       "source": "hacker-news"
-    },
-    {
-      "slug": "Co-dfns/Co-dfns",
-      "name": "Co-dfns",
-      "stars": "804",
-      "score": 6.4,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "lobsters"
     },
     {
       "slug": "xorvoid/sectorc",
@@ -165,7 +165,7 @@
     {
       "slug": "everettjf/PocketNT",
       "name": "PocketNT",
-      "stars": "4.3k",
+      "stars": "4.5k",
       "score": 6.8,
       "brain": "popularity",
       "category": null,
@@ -176,7 +176,7 @@
     {
       "slug": "OpenBMB/MiniCPM-o",
       "name": "MiniCPM-o",
-      "stars": "28k",
+      "stars": "28.1k",
       "score": 7,
       "brain": "popularity",
       "category": null,
@@ -187,7 +187,7 @@
     {
       "slug": "soxoj/maigret",
       "name": "maigret",
-      "stars": "42.9k",
+      "stars": "43.1k",
       "score": 6.4,
       "brain": "popularity",
       "category": null,
@@ -212,15 +212,15 @@
   "sourceStats": {
     "hacker-news": {
       "ok": true,
-      "count": 47
+      "count": 46
     },
     "lobsters": {
       "ok": true,
-      "count": 2
+      "count": 4
     },
     "dev.to": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "github-trending:daily": {
       "ok": true,
@@ -235,8 +235,8 @@
       "count": 10
     },
     "blog:hn-front": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "This operation was aborted"
     },
     "blog:changelog": {
       "ok": true,
@@ -252,11 +252,11 @@
     },
     "blog:fosstodon-opensource": {
       "ok": true,
-      "count": 0
+      "count": 8
     },
     "blog:mastodon-github": {
       "ok": true,
-      "count": 5
+      "count": 12
     }
   },
   "rejectedSummary": {
@@ -1425,6 +1425,23 @@
       "discoveredAt": "2026-12-27T18:17:51.978Z"
     },
     {
+      "name": "firecracker-macos",
+      "slug": "exoharness/firecracker-macos",
+      "note": "Firecracker as a native macOS process on Apple Silicon, for development",
+      "use": "Popular on Hacker News & mastodon github (38 pts · 6 comments · Rust). Check the GitHub README for setup and usage details.",
+      "stars": "74",
+      "starsRaw": 74,
+      "language": "Rust",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "score": 7.3,
+      "brain": "popularity",
+      "source": "hacker-news,blog:mastodon-github",
+      "category": "mobile",
+      "subcategory": "native",
+      "proposedCategory": null,
+      "discoveredAt": "2027-01-01T05:19:52.759Z"
+    },
+    {
       "name": "schema-benchmarks",
       "slug": "open-circle/schema-benchmarks",
       "note": "Transparent comparisons between schema validation libraries",
@@ -1610,23 +1627,6 @@
       "subcategory": "apis",
       "proposedCategory": null,
       "discoveredAt": "2026-12-31T13:53:38.113Z"
-    },
-    {
-      "name": "python-genai",
-      "slug": "googleapis/python-genai",
-      "note": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
-      "use": "Popular on Dev.to (19 pts · 20 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "4.2k",
-      "starsRaw": 4171,
-      "language": "Python",
-      "url": "https://github.com/googleapis/python-genai",
-      "score": 6.4,
-      "brain": "popularity",
-      "source": "dev.to",
-      "category": "ai",
-      "subcategory": "sdk",
-      "proposedCategory": null,
-      "discoveredAt": "2026-12-28T15:33:43.595Z"
     }
   ],
   "pendingNewCategories": [
@@ -1635,8 +1635,8 @@
       "slug": "LayoutXML/Umber-Finch-check",
       "note": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
       "use": "Popular on Hacker News (1156 pts · 396 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "561",
-      "starsRaw": 561,
+      "stars": "562",
+      "starsRaw": 562,
       "language": "Python",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "score": 6.9,
@@ -1645,15 +1645,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "anthropic",
-      "discoveredAt": "2026-12-31T23:09:07.759Z"
+      "discoveredAt": "2027-01-01T05:19:53.640Z"
     },
     {
       "name": "marlin",
       "slug": "simeronAI/marlin",
       "note": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
-      "use": "Popular on Hacker News (599 pts · 166 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "450",
-      "starsRaw": 450,
+      "use": "Popular on Hacker News (601 pts · 166 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "454",
+      "starsRaw": 454,
       "language": "Python",
       "url": "https://github.com/simeronAI/marlin",
       "score": 6.9,
@@ -1662,15 +1662,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "kv-cache",
-      "discoveredAt": "2026-12-31T23:09:08.107Z"
+      "discoveredAt": "2027-01-01T05:19:53.994Z"
     },
     {
       "name": "PocketNT",
       "slug": "everettjf/PocketNT",
       "note": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "use": "Popular on Hacker News (72 pts · 21 comments · C++). Check the GitHub README for setup and usage details.",
-      "stars": "4.3k",
-      "starsRaw": 4279,
+      "stars": "4.5k",
+      "starsRaw": 4524,
       "language": "C++",
       "url": "https://github.com/everettjf/PocketNT",
       "score": 6.8,
@@ -1679,7 +1679,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "android",
-      "discoveredAt": "2026-12-31T23:09:12.660Z"
+      "discoveredAt": "2027-01-01T05:19:57.732Z"
     },
     {
       "name": "round-gauge",
@@ -1696,7 +1696,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "car-gauge",
-      "discoveredAt": "2026-12-31T23:09:12.005Z"
+      "discoveredAt": "2027-01-01T05:19:57.165Z"
     },
     {
       "name": "anansi",
@@ -1713,7 +1713,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "browser",
-      "discoveredAt": "2026-12-31T23:09:11.161Z"
+      "discoveredAt": "2027-01-01T05:19:56.507Z"
     },
     {
       "name": "2026-schedule-c-csv-categorizer",
@@ -1730,7 +1730,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "1099-taxes",
-      "discoveredAt": "2026-12-31T23:09:12.348Z"
+      "discoveredAt": "2027-01-01T05:19:57.463Z"
     },
     {
       "name": "niri",
@@ -1738,7 +1738,7 @@
       "note": "A scrollable-tiling Wayland compositor.",
       "use": "Popular on Hacker News (56 pts · 5 comments · Rust). Check the GitHub README for setup and usage details.",
       "stars": "29.9k",
-      "starsRaw": 29897,
+      "starsRaw": 29907,
       "language": "Rust",
       "url": "https://github.com/niri-wm/niri",
       "score": 6.2,
@@ -1747,7 +1747,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "rust",
-      "discoveredAt": "2026-12-31T23:09:13.559Z"
+      "discoveredAt": "2027-01-01T05:19:58.673Z"
     }
   ]
 }
