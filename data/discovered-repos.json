@@ -1,61 +1,50 @@
 {
-  "updatedAt": "2027-01-01T23:15:05.418Z",
-  "runCount": 15,
+  "updatedAt": "2027-01-02T04:50:15.795Z",
+  "runCount": 16,
   "mode": "popularity-open-web",
   "curatedCount": 64,
   "categoriesCount": 11,
   "minScore": 6,
   "maxAutoRepos": 80,
-  "newCount": 26,
+  "newCount": 25,
   "newRepos": [
     {
-      "slug": "ianchitdas/Cadence",
-      "name": "Cadence",
-      "stars": "81",
-      "score": 8.9,
+      "slug": "calebj0seph/yonder",
+      "name": "yonder",
+      "stars": "17",
+      "score": 8.3,
       "brain": "popularity",
-      "category": null,
-      "subcategory": null,
+      "category": "testing",
+      "subcategory": "e2e",
       "proposedCategory": null,
       "source": "hacker-news,blog:hn-show,blog:mastodon-github"
     },
     {
-      "slug": "idlehandsdev/the-bell",
-      "name": "the-bell",
-      "stars": "64",
-      "score": 8.9,
+      "slug": "ianchitdas/Cadence",
+      "name": "Cadence",
+      "stars": "88",
+      "score": 7.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": null,
-      "source": "hacker-news,blog:hn-front,blog:mastodon-github"
-    },
-    {
-      "slug": "vim/vim",
-      "name": "vim",
-      "stars": "41.7k",
-      "score": 7.7,
-      "brain": "popularity",
-      "category": "mobile",
-      "subcategory": "frameworks",
-      "proposedCategory": null,
-      "source": "hacker-news,blog:mastodon-github"
+      "source": "hacker-news,blog:hn-show"
     },
     {
       "slug": "iamjackg/mi1gba",
       "name": "mi1gba",
-      "stars": "7",
+      "stars": "8",
       "score": 6.7,
       "brain": "popularity",
       "category": "gaming",
       "subcategory": "engines",
       "proposedCategory": null,
-      "source": "hacker-news,blog:mastodon-github"
+      "source": "hacker-news,blog:hn-show"
     },
     {
       "slug": "LayoutXML/Umber-Finch-check",
       "name": "Umber-Finch-check",
-      "stars": "576",
+      "stars": "584",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
@@ -66,12 +55,23 @@
     {
       "slug": "simeronAI/marlin",
       "name": "marlin",
-      "stars": "467",
+      "stars": "469",
       "score": 6.9,
       "brain": "popularity",
       "category": null,
       "subcategory": null,
       "proposedCategory": "kv-cache",
+      "source": "hacker-news"
+    },
+    {
+      "slug": "kklemon/gpucc",
+      "name": "gpucc",
+      "stars": "1.2k",
+      "score": 6.9,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
       "source": "hacker-news"
     },
     {
@@ -88,7 +88,7 @@
     {
       "slug": "opendatalab/MinerU",
       "name": "MinerU",
-      "stars": "91k",
+      "stars": "91.1k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -99,7 +99,7 @@
     {
       "slug": "BitterSecurity/Decepticon",
       "name": "Decepticon",
-      "stars": "34.2k",
+      "stars": "34.4k",
       "score": 8,
       "brain": "popularity",
       "category": null,
@@ -119,20 +119,9 @@
       "source": "github-trending:weekly"
     },
     {
-      "slug": "kklemon/gpucc",
-      "name": "gpucc",
-      "stars": "1.2k",
-      "score": 6.9,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": null,
-      "source": "hacker-news"
-    },
-    {
       "slug": "soxoj/maigret",
       "name": "maigret",
-      "stars": "43.7k",
+      "stars": "43.9k",
       "score": 7.5,
       "brain": "popularity",
       "category": null,
@@ -143,7 +132,7 @@
     {
       "slug": "RoanBrand/espix",
       "name": "espix",
-      "stars": "316",
+      "stars": "337",
       "score": 6.4,
       "brain": "popularity",
       "category": null,
@@ -152,15 +141,15 @@
       "source": "hacker-news"
     },
     {
-      "slug": "KeygraphHQ/shannon",
-      "name": "shannon",
-      "stars": "56.4k",
-      "score": 7.5,
+      "slug": "idlehandsdev/the-bell",
+      "name": "the-bell",
+      "stars": "85",
+      "score": 6.4,
       "brain": "popularity",
-      "category": "backend",
-      "subcategory": "apis",
+      "category": null,
+      "subcategory": null,
       "proposedCategory": null,
-      "source": "github-trending:daily"
+      "source": "hacker-news"
     },
     {
       "slug": "Co-dfns/Co-dfns",
@@ -196,9 +185,31 @@
       "source": "github-trending:daily"
     },
     {
+      "slug": "lobsters/lobsters",
+      "name": "lobsters",
+      "stars": "4.9k",
+      "score": 6.4,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "aggregator",
+      "source": "lobsters"
+    },
+    {
+      "slug": "disposable-email-domains/disposable-email-domains",
+      "name": "disposable-email-domains",
+      "stars": "6k",
+      "score": 6.4,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": "blocklist",
+      "source": "hacker-news"
+    },
+    {
       "slug": "hatchet-dev/hatchet",
       "name": "hatchet",
-      "stars": "9.1k",
+      "stars": "9.2k",
       "score": 7.5,
       "brain": "popularity",
       "category": null,
@@ -218,31 +229,9 @@
       "source": "hacker-news"
     },
     {
-      "slug": "disposable-email-domains/disposable-email-domains",
-      "name": "disposable-email-domains",
-      "stars": "6k",
-      "score": 6.4,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "blocklist",
-      "source": "hacker-news"
-    },
-    {
-      "slug": "lobsters/lobsters",
-      "name": "lobsters",
-      "stars": "4.9k",
-      "score": 6.4,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
-      "proposedCategory": "aggregator",
-      "source": "lobsters"
-    },
-    {
       "slug": "unslothai/unsloth",
       "name": "unsloth",
-      "stars": "86.6k",
+      "stars": "86.7k",
       "score": 7,
       "brain": "popularity",
       "category": null,
@@ -253,7 +242,18 @@
     {
       "slug": "LadybirdBrowser/ladybird",
       "name": "ladybird",
-      "stars": "73.6k",
+      "stars": "73.7k",
+      "score": 6.4,
+      "brain": "popularity",
+      "category": null,
+      "subcategory": null,
+      "proposedCategory": null,
+      "source": "github-trending:daily"
+    },
+    {
+      "slug": "google/osv-scanner",
+      "name": "osv-scanner",
+      "stars": "12.7k",
       "score": 6.4,
       "brain": "popularity",
       "category": null,
@@ -264,22 +264,11 @@
     {
       "slug": "t8y2/motty",
       "name": "motty",
-      "stars": "6.9k",
+      "stars": "7k",
       "score": 6.4,
       "brain": "popularity",
       "category": "mobile",
       "subcategory": "native",
-      "proposedCategory": null,
-      "source": "github-trending:daily"
-    },
-    {
-      "slug": "google/osv-scanner",
-      "name": "osv-scanner",
-      "stars": "12.6k",
-      "score": 6.4,
-      "brain": "popularity",
-      "category": null,
-      "subcategory": null,
       "proposedCategory": null,
       "source": "github-trending:daily"
     },
@@ -323,8 +312,8 @@
       "count": 9
     },
     "blog:hn-front": {
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "error": "This operation was aborted"
     },
     "blog:changelog": {
       "ok": true,
@@ -340,19 +329,19 @@
     },
     "blog:fosstodon-opensource": {
       "ok": true,
-      "count": 2
+      "count": 8
     },
     "blog:mastodon-github": {
       "ok": true,
-      "count": 11
+      "count": 6
     }
   },
   "rejectedSummary": {
-    "bad-description-length": 10,
-    "low-stars": 14,
+    "low-stars": 13,
     "fetch-failed": 1,
+    "bad-description-length": 10,
     "stale": 1,
-    "below-score-threshold": 25,
+    "below-score-threshold": 26,
     "inactive-or-fork": 1
   },
   "repos": [
@@ -780,6 +769,23 @@
       "subcategory": "e2e",
       "proposedCategory": null,
       "discoveredAt": "2026-12-30T23:48:22.523Z"
+    },
+    {
+      "name": "yonder",
+      "slug": "calebj0seph/yonder",
+      "note": "Edit locally, run remotely. Live-syncs your code to dev boxes over SSH, and waits for your latest changes before running a command.",
+      "use": "Popular on Hacker News & hn show & mastodon github (23 pts · 3 comments · Rust). Check the GitHub README for setup and usage details.",
+      "stars": "17",
+      "starsRaw": 17,
+      "language": "Rust",
+      "url": "https://github.com/calebj0seph/yonder",
+      "score": 8.3,
+      "brain": "popularity",
+      "source": "hacker-news,blog:hn-show,blog:mastodon-github",
+      "category": "testing",
+      "subcategory": "e2e",
+      "proposedCategory": null,
+      "discoveredAt": "2027-01-02T04:49:57.500Z"
     },
     {
       "name": "smooth",
@@ -1698,23 +1704,6 @@
       "subcategory": "ui",
       "proposedCategory": null,
       "discoveredAt": "2026-12-28T04:45:05.523Z"
-    },
-    {
-      "name": "raea",
-      "slug": "shinyobjectz/raea",
-      "note": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "use": "Popular on GitHub Trending (+222 trending · TypeScript). Check the GitHub README for setup and usage details.",
-      "stars": "7.2k",
-      "starsRaw": 7221,
-      "language": "TypeScript",
-      "url": "https://github.com/shinyobjectz/raea",
-      "score": 7,
-      "brain": "popularity",
-      "source": "github-trending:daily",
-      "category": "ai-skills",
-      "subcategory": "blender-skills",
-      "proposedCategory": null,
-      "discoveredAt": "2026-12-29T14:32:23.338Z"
     }
   ],
   "pendingNewCategories": [
@@ -1723,8 +1712,8 @@
       "slug": "LayoutXML/Umber-Finch-check",
       "note": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
       "use": "Popular on Hacker News (1160 pts · 396 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "576",
-      "starsRaw": 576,
+      "stars": "584",
+      "starsRaw": 584,
       "language": "Python",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "score": 6.9,
@@ -1733,15 +1722,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "anthropic",
-      "discoveredAt": "2027-01-01T23:14:51.162Z"
+      "discoveredAt": "2027-01-02T04:49:59.533Z"
     },
     {
       "name": "marlin",
       "slug": "simeronAI/marlin",
       "note": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
-      "use": "Popular on Hacker News (603 pts · 168 comments · Python). Check the GitHub README for setup and usage details.",
-      "stars": "467",
-      "starsRaw": 467,
+      "use": "Popular on Hacker News (603 pts · 169 comments · Python). Check the GitHub README for setup and usage details.",
+      "stars": "469",
+      "starsRaw": 469,
       "language": "Python",
       "url": "https://github.com/simeronAI/marlin",
       "score": 6.9,
@@ -1750,7 +1739,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "kv-cache",
-      "discoveredAt": "2027-01-01T23:14:51.454Z"
+      "discoveredAt": "2027-01-02T04:49:59.901Z"
     },
     {
       "name": "anansi",
@@ -1767,15 +1756,15 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "browser",
-      "discoveredAt": "2027-01-01T23:14:54.542Z"
+      "discoveredAt": "2027-01-02T04:50:03.961Z"
     },
     {
       "name": "disposable-email-domains",
       "slug": "disposable-email-domains/disposable-email-domains",
       "note": "a list of disposable email domains",
-      "use": "Popular on Hacker News (56 pts · 42 comments · Python). Check the GitHub README for setup and usage details.",
+      "use": "Popular on Hacker News (60 pts · 43 comments · Python). Check the GitHub README for setup and usage details.",
       "stars": "6k",
-      "starsRaw": 6019,
+      "starsRaw": 6029,
       "language": "Python",
       "url": "https://github.com/disposable-email-domains/disposable-email-domains",
       "score": 6.4,
@@ -1784,13 +1773,13 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "blocklist",
-      "discoveredAt": "2027-01-01T23:14:55.404Z"
+      "discoveredAt": "2027-01-02T04:50:04.596Z"
     },
     {
       "name": "lobsters",
       "slug": "lobsters/lobsters",
       "note": "Computing-focused community centered around link aggregation and discussion",
-      "use": "Popular on Lobsters (16 pts · 18 comments · Ruby). Check the GitHub README for setup and usage details.",
+      "use": "Popular on Lobsters (18 pts · 18 comments · Ruby). Check the GitHub README for setup and usage details.",
       "stars": "4.9k",
       "starsRaw": 4889,
       "language": "Ruby",
@@ -1801,7 +1790,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "aggregator",
-      "discoveredAt": "2027-01-01T23:14:55.658Z"
+      "discoveredAt": "2027-01-02T04:50:04.282Z"
     },
     {
       "name": "niri",
@@ -1809,7 +1798,7 @@
       "note": "A scrollable-tiling Wayland compositor.",
       "use": "Popular on Hacker News (57 pts · 5 comments · Rust). Check the GitHub README for setup and usage details.",
       "stars": "29.9k",
-      "starsRaw": 29931,
+      "starsRaw": 29932,
       "language": "Rust",
       "url": "https://github.com/niri-wm/niri",
       "score": 6.2,
@@ -1818,7 +1807,7 @@
       "category": null,
       "subcategory": null,
       "proposedCategory": "rust",
-      "discoveredAt": "2027-01-01T23:14:56.715Z"
+      "discoveredAt": "2027-01-02T04:50:06.237Z"
     }
   ]
 }
